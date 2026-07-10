@@ -2,13 +2,13 @@
 
 An online course platform focused on teaching social skills and friendship-building. The platform features a unique format where each 20-minute lesson is taught by a different instructor or guest, creating a diverse and dynamic learning experience. The content centers around personal development, social intelligence, and interpersonal relationships — helping learners become better friends and more socially confident individuals.
 
-Source: https://-5f09ac7e.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את התואר בחינוך מקוון שישנה את חייך — שםהחבר
 
-URL: https://-5f09ac7e.zappy5.app
+URL: https://example.com
 Description: פלטפורמת לימוד מקוונת ייחודית המלמדת מיומנויות חברתיות ובניית חברויות. הצטרף עכשיו לקורסים קצרים עם מרצים מתחלפים ופתח ביטחון חברתי אמיתי.
 
 גלה את התואר בחינוך מקוון שישנה את חייך — שםהחבר
@@ -531,7 +531,7 @@ Description: פלטפורמת לימוד מקוונת ייחודית המלמד�
 
 ## שיטה מהפכנית ללמידה חברתית אונליין — שםהחבר
 
-URL: https://-5f09ac7e.zappy5.app/how-it-works
+URL: https://example.com/how-it-works
 Description: גלה איך כל שיעור בן 20 דקות עם מדריך אחר הופך את תוכניות החינוך המקוון לחוויית צמיחה אישית. התחל ללמוד בדרך שמרגשת ומחברת.
 
 שיטה מהפכנית ללמידה חברתית אונליין — שםהחבר
@@ -1027,7 +1027,7 @@ Description: גלה איך כל שיעור בן 20 דקות עם מדריך אח
 
 ## הכר את הקולות שמעצבים את עתידך החברתי — שםהחבר
 
-URL: https://-5f09ac7e.zappy5.app/voices
+URL: https://example.com/voices
 Description: מגוון מרצים אורחים מביאים זוויות חדשות לכל שיעור בפלטפורמת החינוך המקוון שלנו. קבל השראה ממומחים לאינטליגנציה חברתית עוד היום.
 
 הכר את הקולות שמעצבים את עתידך החברתי — שםהחבר
@@ -1550,7 +1550,7 @@ Description: מגוון מרצים אורחים מביאים זוויות חדש
 
 ## הסיפור שמאחורי המהפכה בחינוך המקוון — שםהחבר
 
-URL: https://-5f09ac7e.zappy5.app/about
+URL: https://example.com/about
 Description: אנחנו בונים פלטפורמה לתוכניות חינוך מקוון המתמקדות בחברות ואינטליגנציה חברתית. קרא על החזון שלנו לשנות את הדרך שבה אנשים מתחברים.
 
 הסיפור שמאחורי המהפכה בחינוך המקוון — שםהחבר
@@ -1967,7 +1967,7 @@ Description: אנחנו בונים פלטפורמה לתוכניות חינוך 
 
 ## צור את הקשר הראשון שלך להצלחה חברתית — שםהחבר
 
-URL: https://-5f09ac7e.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלות על תוכניות החינוך המקוון שלנו? פנה אלינו עכשיו וקבל מענה אישי. בוא נתחיל לבנות את הביטחון החברתי שלך יחד.
 
 צור את הקשר הראשון שלך להצלחה חברתית — שםהחבר
@@ -2309,7 +2309,7 @@ Description: יש שאלות על תוכניות החינוך המקוון של�
 
 ## עגלת קניות
 
-URL: https://-5f09ac7e.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - שםהחבר
@@ -2563,7 +2563,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-5f09ac7e.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - שםהחבר
@@ -3003,7 +3003,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-5f09ac7e.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - שםהחבר
@@ -3264,7 +3264,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-5f09ac7e.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - שםהחבר
@@ -3680,7 +3680,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-5f09ac7e.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה שנרשמת לקורס
 
 ההזמנה התקבלה! - שםהחבר
@@ -3958,7 +3958,7 @@ Description: תודה שנרשמת לקורס
 
 ## מדיניות החזרות
 
-URL: https://-5f09ac7e.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - שםהחבר
@@ -4265,7 +4265,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## מדיניות פרטיות
 
-URL: https://-5f09ac7e.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4549,7 +4549,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-5f09ac7e.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4842,7 +4842,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-5f09ac7e.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5154,7 +5154,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - פנייתך התקבלה
 
-URL: https://-5f09ac7e.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך. ההודעה שלך התקבלה בהצלחה אצל הצוות שלנו. אנו מציעים את התוכניות הטובות ביותר עבור online education degree ונחזור אליך בהקדם.
 
 תודה רבה - פנייתך התקבלה
@@ -5390,7 +5390,7 @@ Description: תודה רבה על פנייתך. ההודעה שלך התקבלה
 
 ## Courses
 
-URL: https://-5f09ac7e.zappy5.app/courses
+URL: https://example.com/courses
 Description: Browse all available courses.
 
 - קורסים כל הקורסים
@@ -5532,7 +5532,7 @@ Loading courses…
 
 ## Courses
 
-URL: https://-5f09ac7e.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: Browse courses in this category.
 
 - קורסים כל הקורסים
@@ -5677,7 +5677,7 @@ Loading courses…
 
 ## Course
 
-URL: https://-5f09ac7e.zappy5.app/courses/:slug
+URL: https://example.com/courses/:slug
 Description: Course details and curriculum.
 
 - קורסים כל הקורסים
@@ -5839,7 +5839,7 @@ Already enrolled?   Log in
 
 ## Lesson
 
-URL: https://-5f09ac7e.zappy5.app/lesson/:lessonId
+URL: https://example.com/lesson/:lessonId
 Description: Lesson player.
 
 - קורסים כל הקורסים
@@ -5992,7 +5992,7 @@ Next
 
 ## My Learning
 
-URL: https://-5f09ac7e.zappy5.app/my-learning
+URL: https://example.com/my-learning
 Description: Your enrolled courses and progress.
 
 - קורסים כל הקורסים
@@ -6137,7 +6137,7 @@ You haven't enrolled in any courses yet.
 
 ## Certificate Verification
 
-URL: https://-5f09ac7e.zappy5.app/certificate/:code
+URL: https://example.com/certificate/:code
 Description: Verify a course completion certificate.
 
 - קורסים כל הקורסים
