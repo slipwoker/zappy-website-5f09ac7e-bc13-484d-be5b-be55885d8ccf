@@ -1,0 +1,121 @@
+# שםהחבר — Generative Engine Optimization Map
+
+> An online course platform focused on teaching social skills and friendship-building. The platform features a unique format where each 20-minute lesson is taught by a different instructor or guest, creating a diverse and dynamic learning experience. The content centers around personal development, social intelligence, and interpersonal relationships — helping learners become better friends and more socially confident individuals.
+
+---
+
+## Pages
+
+### בית
+https://-5f09ac7e.zappy5.app
+פלטפורמת לימוד מקוונת ייחודית המלמדת מיומנויות חברתיות ובניית חברויות. הצטרף עכשיו לקורסים קצרים עם מרצים מתחלפים ופתח ביטחון חברתי אמיתי.
+
+### איך זה עובד
+https://-5f09ac7e.zappy5.app/how-it-works
+גלה איך כל שיעור בן 20 דקות עם מדריך אחר הופך את תוכניות החינוך המקוון לחוויית צמיחה אישית. התחל ללמוד בדרך שמרגשת ומחברת.
+
+### קולות
+https://-5f09ac7e.zappy5.app/voices
+מגוון מרצים אורחים מביאים זוויות חדשות לכל שיעור בפלטפורמת החינוך המקוון שלנו. קבל השראה ממומחים לאינטליגנציה חברתית עוד היום.
+
+### אודות
+https://-5f09ac7e.zappy5.app/about
+אנחנו בונים פלטפורמה לתוכניות חינוך מקוון המתמקדות בחברות ואינטליגנציה חברתית. קרא על החזון שלנו לשנות את הדרך שבה אנשים מתחברים.
+
+### צור קשר
+https://-5f09ac7e.zappy5.app/contact
+יש שאלות על תוכניות החינוך המקוון שלנו? פנה אלינו עכשיו וקבל מענה אישי. בוא נתחיל לבנות את הביטחון החברתי שלך יחד.
+
+### Cart
+https://-5f09ac7e.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-5f09ac7e.zappy5.app/checkout
+תשלום
+
+### Login
+https://-5f09ac7e.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-5f09ac7e.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-5f09ac7e.zappy5.app/order-success
+תודה שנרשמת לקורס
+
+### תודה רבה - פנייתך התקבלה
+https://-5f09ac7e.zappy5.app/thank-you
+תודה רבה על פנייתך. ההודעה שלך התקבלה בהצלחה אצל הצוות שלנו. אנו מציעים את התוכניות הטובות ביותר עבור online education degree ונחזור אליך בהקדם.
+
+### Courses
+https://-5f09ac7e.zappy5.app/courses
+Browse all available courses.
+
+### Course Category
+https://-5f09ac7e.zappy5.app/category/:slug
+Browse courses in this category.
+
+### Course Detail
+https://-5f09ac7e.zappy5.app/courses/:slug
+Course details and curriculum.
+
+### Lesson
+https://-5f09ac7e.zappy5.app/lesson/:lessonId
+Lesson player.
+
+### My Learning
+https://-5f09ac7e.zappy5.app/my-learning
+Your enrolled courses and progress.
+
+### Certificate
+https://-5f09ac7e.zappy5.app/certificate/:code
+Verify a course completion certificate.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-5f09ac7e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-5f09ac7e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-5f09ac7e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About שםהחבר
+An online course platform focused on teaching social skills and friendship-building. The platform features a unique format where each 20-minute lesson is taught by a different instructor or guest, creating a diverse and dynamic learning experience. The content centers around personal development, social intelligence, and interpersonal relationships — helping learners become better friends and more socially confident individuals.
+
+## Target Audience
+- אנשים שרוצים ללמוד כיצד להיות חבר טוב יותר ולשפר מיומנויות חברתיות
+- משפרי מיומנויות חברתיות
+- מקצוענים מתקדמים בקריירה
+- מבודדים חברתיים שמחפשים רשתות
+
+## Industry
+Online Education
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-5f09ac7e.zappy5.app/sitemap.xml
+- Robots: https://-5f09ac7e.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-5f09ac7e.zappy5.app/llms-full.txt
+- Products (JSON): https://-5f09ac7e.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-5f09ac7e.zappy5.app/product-feed.xml
